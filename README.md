@@ -185,6 +185,7 @@
 
 ## Python 
 
+- [NVlabs/nanolize](https://github.com/NVlabs/nanolize) - Start nano. Stay nano. Nano code2video. https://discord.com/invite/dfVuTAB4GD
 - [NandhaKishorM/laya](https://github.com/NandhaKishorM/laya) - Non-autoregressive System 1 decision engine. Typed choice, score and yes/no decisions over any text in a single forward pass, in 100+ languages, with a router that picks the right checkpoint per reque
 - [DarkWanderer/cmake_template](https://github.com/DarkWanderer/cmake_template) - Template for cross-platform VisualStudio-compatible CMake project with GitHub CI
 - [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) - The agent that grows with you
